@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36.7 27.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x=".14" y="12.33" width="36.51" height="2.83" rx=".21" ry=".21" transform="translate(-4.53 15.04) rotate(-40)"/>
+  <rect class="cls-1" x=".08" y="12.38" width="36.51" height="2.83" rx=".21" ry=".21" transform="translate(13.16 -8.56) rotate(40)"/>
+</svg>

@@ -1,0 +1,494 @@
+@charset "utf-8";
+
+/* 初期スタイル調整 */
+* {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* body全体の初期スタイル調整 */
+body {
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: "Noto Serif JP", serif;
+  font-style: normal;
+	color:#ffffff;
+	background-color: #000000;
+	 margin: 0;
+}
+
+
+/* 各要素の初期スタイル調整 */
+h1, h2, h3 {
+  margin-top: 0;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;
+}
+a:hover {
+  color: #CDCF92;
+  text-decoration: underline;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+ul {
+  margin: 1em 0;
+  padding: 0;
+  list-style: none;
+}
+figure {
+  margin: 0;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+address {
+  font-style: normal;
+}
+/* ---------- 初期スタイル調整 ここまで ---------- */
+
+
+
+/* ヘッダー */
+.header{
+	position: relative;
+	padding: 15px 0 0 0;
+	background-color: black;
+}
+.logo{
+	width: 180px;
+	margin: 0px auto;
+	padding-bottom: 5px;  
+}
+
+/* ----- ナビゲーション部分は少し高度なため、こちらで先に記入しています ----- */
+/* ナビゲーション */
+.nav-toggle {
+	display: none;
+}
+.btn-burger {
+	position: absolute;
+	top: 5px;
+	right: 10px;
+	z-index: 2;
+	display: block;
+	width: 44px;
+	height: 44px;
+	background: url("../img/burger.svg") center center / 35px 20px no-repeat;
+	cursor: pointer;
+}
+.nav-toggle:checked ~ .btn-burger {
+	background: url("../img/close.svg") center center / 26px 26px no-repeat;
+}
+.nav {
+	padding-top: 10px;
+	background: black;
+}
+.nav-list {
+	display: none;
+	margin: 0 5px 0 0px;
+	padding-bottom: 10px;
+}
+.nav-list li {
+	margin: 0;
+	padding: 10px;
+}
+.nav-list a {
+	display: block;
+	color: #fff;
+}
+.nav-toggle:checked ~ .nav .nav-list {
+	display: block;
+}
+.nav-logo{
+	display: none;
+	}
+
+
+/* フッター */
+.footer{
+	padding: 30px 0 30px;
+	color: #6a421f;
+	text-align: center;
+	background-color: black;
+}
+.footer-logo{
+	width:180px;
+	margin: 0 auto;
+}
+.copyright{
+	margin:10px 0 10px;
+}
+.copyright small{
+	font-size: 11px;
+	color: white;
+}
+/*共通*/
+.section {
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 0;
+}
+.section h3{
+	margin-bottom: 50px;
+	margin-right: 90px;
+	font-size: 70px;
+}
+.heading-topic {
+
+	text-align: center;
+	color: #6a421f;
+}
+/* animations */
+.ani-fadein{
+  animation: ani-fadeIn 5s cubic-bezier(0.33, 1, 0.68, 1) forwards;
+}
+ 
+@keyframes ani-fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+
+}
+.scroll{  
+   animation: fadeIn linear both;
+  animation-timeline: view();
+  animation-range: entry 25% cover 50%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    clip-path: inset(45% 20% 45% 20%);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0% 0% 0% 0%);
+  }}
+.big {
+  transition-duration: .4s;
+}
+.big:hover {
+  transform: scale(1.1);
+}
+.kurukuru {
+  opacity: 0;
+}
+.kurukuru{
+  animation: kurukuru 1.4s ease-out;
+  opacity: 1;
+}
+@keyframes kurukuru {
+  0%{
+    transform: rotateY(0) translateY(40px);
+    opacity: 0;
+  }
+  100%{
+    transform: rotateY(360deg) translateY(0);
+    opacity: 1;
+  }
+}
+/* TOPページ */
+
+.top {
+	height: 120vw;
+	margin-bottom: 200px;
+	background: 
+		url("../img/top_img.png")center bottom / cover ;
+  background-position: top;
+	position: relative;
+	padding: 50px;
+}
+
+.top-logo p{
+	position: absolute;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  color: #fff;
+  font-size: 1.8rem;
+  margin: 0!important;
+  padding: 0!important;
+	
+	
+}
+
+/*ここからメイン*/
+
+.col{
+	
+	margin: 0 auto 50px;
+	background: #4A0000;
+	padding-top: 10px;
+}
+
+.col p {
+	margin-top: 10px;
+	text-align: right;
+	font-size: 1.5rem;
+	padding-right: 20px;
+}
+.heading-topic{
+	min-width: 10px;
+	max-width: 250px;
+	margin-top: 50px;
+	margin-bottom: 30px;
+	margin-left: 10%;
+	background-color: black;
+}
+.col-image{
+	margin: 0 auto;
+	
+}
+.story-image{
+	margin: 0 8vw;
+  width: 80vw;
+  
+}
+.story-bg{
+	background-color: #4A0000;
+	padding-bottom: 20px;
+	margin:  0 0 50px 0;
+		border-top: #B39F45 solid;
+	border-bottom: #B39F45 solid;
+}
+.character-image{
+	padding-top: 50vw;
+	background-image: url("../img/top_characterimg.png");
+	background-size: cover;
+	background-position: center;
+}
+.character-bg{
+	background-color: #4A0000;
+	padding-bottom: 20px;
+	border-top: #B39F45 solid;
+	border-bottom: #B39F45 solid;
+  
+  
+}
+.caption{
+	text-align: center;
+	font-size: 3.4vw;
+	padding: 10px 0 20px 0;
+	margin-top: 50vw;
+	margin-bottom: 50vw;
+}
+
+.info-content{
+		display: flex;
+	margin: 0 auto;
+	}
+.product-info p{
+	font-size: 0.6rem;
+	border-bottom: #ffffff solid thin;
+	border-top: #ffffff solid thin;
+	padding: 5px;
+	margin-right: 0px;
+	margin-left: 10px;
+	text-align: left;
+}
+
+.product-image{
+	width: 250px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+.product-bg{
+	background-color: #4A0000;
+	padding: 20px 50px 50px 50px;
+	margin:  0 0 50px 0;
+	border-top: #B39F45 solid;
+	border-bottom: #B39F45 solid;
+}
+/* ストーリー */
+.storypage-bg{
+	padding-top: 1vw;
+	padding-bottom: 20vw;
+	background-image: url("../guide/img/story_bg.png");
+	background-size: cover;
+}
+.storypage-caption{
+	margin-top: 20vw;
+	padding-right: 30vw;
+}
+.subpage-ttl{
+	text-align: center;
+	margin: 0 auto;
+	padding-top: 20vw;
+	padding-bottom: 5vw;
+	padding-right: 20vw;
+	padding-left: 20vw;
+}
+.story-gallery{
+	padding: 1vw 15vw 3vw 15vw;
+}
+.subpage-caption{
+	color: black;
+	text-align: center;
+	font-size: 3vw;
+	margin-bottom: 15vw;
+	margin-top: 15vw;
+}
+/* 登場人物 */
+.subpage-bg{
+	padding-top: 1vw;
+	padding-bottom: 20vw;
+	background-image: url("../contact/img/character_bg.png");
+	background-size: cover;
+}
+.character-list{
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	background: linear-gradient(transparent 70%, #8D0000 40%);
+	}
+
+.character-list li{
+	margin: 5vw;
+	width: 20vw;
+}
+/*キャラクター個人ページ*/
+.characterpage{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 20px;
+}
+.chara-tatie{
+	width: 37vw;
+}
+.chara-caption{
+	color: black;
+	width: 40vw;
+	border-bottom: solid #000000;
+	border-top: solid #000000;
+	padding: 40px;
+}
+/*ギャラリーページ*/
+.gallery-caption{
+	font-size: 3vw;
+	text-align: center;
+	font-weight: lighter;
+	color: black;
+	margin-bottom: 70px;
+}
+/*ここからPC用表示*/
+@media screen and (min-width: 768px){
+	.header {
+		padding: 1px 0 0;
+	}
+	.logo{
+	    display: block;
+		width: 180px;
+		position: absolute;
+		margin: 10px;
+		left: 10%;
+		top: 0%;
+	}
+	.btn-burger{
+		display: none;
+	}
+	.nav {
+		padding: 40px 0;
+	}
+
+	.nav-list{
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		padding: 0;
+		position: relative;
+		margin-left: 50%;
+	}
+	.nav-list li{
+		flex: 0 1 auto;
+		padding: 0 20px;
+		line-height: 1;
+		border-right: 1px solid #fff;
+	}
+	.nav-list li:first-child {
+		border-left: 1px solid #fff;
+	}
+	
+	.nav-toggle:checked ~ .nav .nav-list {
+		display: flex;
+	}
+	.top{
+		padding-bottom: 90vw;
+	}
+	.top-logo img{
+		width: 70vw;
+	}
+	.col p {
+	margin-top: 40px;
+	text-align: right;
+	padding-right: 70px;
+		font-size: 150%;
+}
+.heading-topic{
+	min-width: 10px;
+	max-width: 300px;
+	margin-top: 80px;
+	margin-bottom: 30px;
+	margin-left: 10%;
+	background-color: black;
+}
+
+	.footer {
+		padding: 50px 0 20px;
+	}
+	.footer-sns {
+		margin: 30px 0;
+	}
+	.section {
+		margin-bottom: 100px;
+	}
+	.heading-section{
+		margin-bottom: 50px;
+	}
+	.top{
+		height: 378px;
+		margin-bottom: 200px;
+	}
+	
+/*ここからメイン*/
+
+.product-info p{
+	font-size: 1.5vw;
+	text-align: left;
+	margin-top: 50px;
+}
+	.product-image{
+		width: 600px;
+		margin: 0 2vw 0 5vw;
+	}
+	.caption{
+		font-size: 3vw;
+	}
+	
+/*キャラクター個人ページ*/
+.characterpage{
+	align-items: flex-start;
+	}
+.chara-caption{
+	width: 100vw;
+	font-size: 2vw;
+	margin-right: 10vw;
+	margin-top: 8vw;
+	}
+  /*ギャラリーページ*/
+.gallery-caption{
+  font-size: 2vw;}
+}/*これよりも上に書く*/
